@@ -1,4 +1,4 @@
-You can follow these steps to add a statistic page to the website:
+You can follow these steps to add a static page to the website:
 1. In views folder, add a .html file (e.g. members.html)
 2. Edit that html file content as you like
 3. In index.js file, add following code:
